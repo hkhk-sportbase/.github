@@ -1,17 +1,15 @@
 <div align="center">
 
-# 🏟️ HKHK SportBase
+# 🎓 HKHK loovprojektid
 
-**Haapsalu Kutsehariduskeskuse IT-24 lõiminguprojekt** · aprill 2026
+**Haapsalu Kutsehariduskeskuse IT-õpilaste projektid** · päris repod, päris commit'id
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?logo=githubactions&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000?logo=markdown)
 ![Mermaid](https://img.shields.io/badge/Mermaid-FF3670?logo=mermaid)
-
-![Last commit](https://img.shields.io/github/last-commit/hkhk-sportbase/sportbase?label=viimane%20commit&color=success)
-![Issues](https://img.shields.io/github/issues/hkhk-sportbase/sportbase?label=lahtised%20issues)
 
 </div>
 
@@ -19,38 +17,43 @@
 
 ## TL;DR
 
-> 4 päeva. 9 ainet. 1 server. Päris commit'id.
+> Ülesanded on issued. Töö on repos. Päevik on kommentaarides. Mida pole GitHubis, seda pole tehtud.
 
-Iga IT-24 õpilane ehitab oma **Linux serveri**, paneb sinna **MySQL-i** ja kavandab spordibaasi broneerimissüsteemi koos dokumentatsiooni, arhitektuuri ja backup-strateegiaga.
+## 📦 Projektid
 
-```bash
-$ git checkout -b paev1
-$ # let's go
-```
+| Projekt | Kellele | Mis | Millal |
+|---|---|---|---|
+| 🏟️ [**SportBase**](https://github.com/hkhk-loovprojektid/sportbase) | IT-24, individuaalne | Oma Linux-server + MySQL + backup spordibaasi broneerimiskeskusele. 9 aine lõiming, 4 päeva. | aprill 2026 ✅ |
+| 🚪 **Uksesilt** | 3-liikmeline tiim | Ekraan vanast tabletist klassiukse kõrvale — näitab, kas ruum on hõivatud, mis tund käib, millal vabaneb. Andmed Tahvli avalikust API-st. Loovtöö + Õpilasleiutajate konkurss. | sept–nov 2026 🔨 |
 
-## 🛠️ Stack
-
-`Linux` · `MySQL/MariaDB` · `Bash` · `Mermaid` · `Markdown` · `Git` · `GitHub Actions` · `Proxmox`
-
-## 📂 Repod
+## 📂 Kuidas iga projekt on ehitatud
 
 | Repo | Mis on |
 |------|--------|
-| [`sportbase`](https://github.com/hkhk-sportbase/sportbase) | 📚 Avalik wiki + Discussions |
-| `sportbase-template` | 🎓 Classroom template |
-| `sportbase-materjalid` | 🔒 Õpetajate materjalid + automatiseerimine |
-| `sportbase-<õpilane>` | 👤 Iga õpilase oma projekt |
+| `<projekt>` | 📚 Avalik wiki + Discussions |
+| `<projekt>-template` | 🎓 Classroom template — juhend, ülesanded, automaatika |
+| `<projekt>-materjalid` | 🔒 Juhendaja materjalid, rubriigid, plaanid |
+| `<projekt>-<õpilane>` | 👤 Õpilase/tiimi repo, loob GitHub Classroom |
+
+## 🛠️ Stack
+
+`Git` · `GitHub Classroom` · `GitHub Actions` · `Linux` · `MySQL/MariaDB` · `Bash` · `JavaScript` · `Markdown` · `Mermaid` · `Proxmox`
 
 ## 🚀 Alusta siit
 
-→ **[Wiki — Git töövoog, juhendid, vormid](https://github.com/hkhk-sportbase/sportbase/wiki)**
+→ **[SportBase wiki — Git töövoog, juhendid, vormid](https://github.com/hkhk-loovprojektid/sportbase/wiki)**
 
-→ [Sõnastik](https://github.com/hkhk-sportbase/sportbase/wiki/Sonastik)
+→ [Sõnastik](https://github.com/hkhk-loovprojektid/sportbase/wiki/Sonastik)
 
-→ [Discussions — küsi abi](https://github.com/hkhk-sportbase/sportbase/discussions)
+→ [Discussions — küsi abi](https://github.com/hkhk-loovprojektid/sportbase/discussions)
+
+## 🔐 Reeglid
+
+- Midagi salajast (paroole, küpsiseid, võtmeid) repos ei ole. Kunagi.
+- Iga päeva/kohtumise lõpus päevik: mida tegid · mis otsustasid · mis jäi kinni · mis järgmisena.
 
 ---
 
 <div align="center">
-<sub>built by IT-24 · powered by coffee + Stack Overflow</sub>
+<sub>juhendaja Maria Talvik · built by HKHK IT · powered by coffee + Stack Overflow</sub>
 </div>
